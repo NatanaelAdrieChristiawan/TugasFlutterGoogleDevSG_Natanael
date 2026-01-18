@@ -11,7 +11,7 @@ Aplikasi ini menampilkan halaman profil pengguna yang terdiri dari:
 - **Form**: Input field untuk email.
 - **Action**: Tombol simpan.
 
-![Tampilan Aplikasi](assets/image.png)
+<img src="assets/image.png" alt="Tampilan Aplikasi" width="300" />
 
 ## 🛠️ Best Practices yang Diterapkan
 
@@ -22,15 +22,9 @@ Sesuai dengan panduan "Kesalahan Umum", aplikasi ini telah menerapkan:
 3.  **Penggunaan SizedBox**: Menggunakan `SizedBox` untuk memberikan jarak antar elemen, bukan membungkus setiap elemen dengan `Container` + padding/margin, sehingga tree widget lebih bersih.
 4.  **Efisiensi Widget**: Tidak ada penggunaan `Container` yang tidak perlu. `Container` hanya digunakan saat membutuhkan dekorasi spesifik (seperti bayangan pada avatar).
 
-## ✨ Animasi
-
-Aplikasi ini menggunakan animasi sederhana namun elegan:
-- **FadeIn & SlideUp**: Saat halaman dibuka, konten akan muncul secara perlahan dan bergerak dari bawah ke atas.
-- **Hero Animation**: (Opsional untuk pengembangan selanjutnya) Struktur sudah siap untuk animasi transisi antar halaman.
-
 ## 🚀 Cara Menjalankan
 
-Pastikan Flutter SDK sudah terinstall dan berjalan dengan baik.
+Pastiin Flutter SDK sudah terinstall.
 
 1.  Clone atau buka folder project ini.
 2.  Jalankan perintah berikut di terminal untuk mengambil dependencies:
